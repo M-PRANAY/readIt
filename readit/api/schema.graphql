@@ -1,0 +1,53 @@
+type User {
+  id: ID!
+  username: String!
+  name: String!
+  progress: [LessonProgress!]!
+}
+
+type Topic {
+  id: ID!
+  title: String!
+  description: String
+  status: TopicStatus!
+  lessons: [Lesson!]!
+}
+
+type Lesson {
+  id: ID!
+  topicId: ID!
+  title: String!
+  summary: String
+  sortOrder: Int!
+  durationMinutes: Int
+}
+
+type LessonProgress {
+  lessonId: ID!
+  completedAt: String
+  lastOpenedAt: String!
+}
+
+enum TopicStatus {
+  active
+  planned
+}
+
+type Query {
+  me: User
+  user(id: ID!): User
+  topics: [Topic!]!
+  topic(id: ID!): Topic
+}
+
+type Mutation {
+  register(username: String!, password: String!, name: String): AuthPayload!
+  login(username: String!, password: String!): AuthPayload!
+  markLessonComplete(lessonId: ID!): LessonProgress!
+  markLessonUnread(lessonId: ID!): LessonProgress!
+}
+
+type AuthPayload {
+  token: String!
+  user: User!
+}

@@ -1,0 +1,62 @@
+Web Project Specs
+=================
+
+Project name:
+ReadIt
+
+Short description:
+a platform to read About any concept and can keep a track of what you read.
+
+Primary goal:
+
+Target users:
+
+Pages needed:
+- Home: interactive UI to select topics, example : system design, DSA- leetcode
+- About:
+- Contact:
+- Other pages: should contain login page and user information and keeps a track of percentage read using login info
+
+Main features:
+- 
+- 
+- 
+
+Design style:
+- Colors:
+- Fonts:
+- Layout preference:
+- Examples or inspiration: educative.io
+
+Content:
+- Text/copy available?
+- Images/logos available?
+- Any links/socials/contact info?
+
+Tech preferences:
+- Frontend framework, if any: use react for front end. use gRPC/graphql. REST also works.use 
+- Backend needed? If yes, describe: store data in database.
+- Database needed? If yes, describe: oracle sql.use sqlcl to create a db,tables etc
+- Authentication/login needed? Yes. For now, use username/password authentication and store user credentials in the database.
+- Hosting preference:
+
+Forms and data:
+- Contact form?
+- Newsletter/signup?
+- Payments?
+- Admin panel?
+
+Responsive requirements:
+- Desktop:yes
+- Tablet:
+- Mobile:yes
+
+SEO/accessibility requirements:
+
+Timeline or priority:
+
+Anything to avoid:
+
+Additional notes:
+implement system design pages for now. refer to educative.io as a webpage inspiration. get the content of system design from wikipidea/https://bytes.usc.edu/~saty/courses/docs/data/SystemDesignInterview.pdf
+keep other pages empty for now
